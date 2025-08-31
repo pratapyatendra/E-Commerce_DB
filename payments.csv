@@ -1,0 +1,5 @@
+payment_id,order_id,amount,payment_date,method
+5001,1001,850,8/1/2022,Credit Card
+5002,1002,240,8/6/2022,PayPal
+5003,1004,450,9/15/2022,Debit Card
+5004,1005,120,10/2/2022,Credit Card

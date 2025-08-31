@@ -1,0 +1,5 @@
+customer_id,first_name,last_name,email,phone,city,country,created_at
+1,John,Doe,john@example.com,1234567890,New York,USA,1/15/2021
+2,Jane,Smith,jane@example.com,9876543210,Los Angeles,USA,3/22/2021
+3,Raj,Kumar,raj@example.com,5554443322,Delhi,India,7/10/2022
+4,Maria,Garcia,maria@example.com,6667778888,Madrid,Spain,9/1/2022

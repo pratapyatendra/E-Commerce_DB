@@ -1,0 +1,5 @@
+product_id,product_name,category,price,stock_qty
+101,Laptop,Electronics,850,50
+102,Headphones,Electronics,120,200
+103,Office Chair,Furniture,300,80
+104,Coffee Machine,Appliances,150,60

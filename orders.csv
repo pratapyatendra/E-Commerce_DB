@@ -1,0 +1,6 @@
+order_id,customer_id,product_id,order_date,quantity,status
+1001,1,101,8/1/2022,1,Shipped
+1002,2,102,8/5/2022,2,Delivered
+1003,3,103,9/10/2022,1,Pending
+1004,4,104,9/15/2022,3,Delivered
+1005,1,102,10/2/2022,1,Shipped
